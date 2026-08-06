@@ -1,2 +1,3 @@
 # NCA-AIIO-STUDY-NOTE
-NCA-AIIO-笔记-豆包生成
+NCA-AIIO-笔记-deepseek生成
+
